@@ -1,0 +1,9 @@
+mcp/Scripts/activate
+pip install "mcp[cli]" chromadb 
+mcp dev rag_server.py    
+
+run command of rag mcp: 
+
+ npx @modelcontextprotocol/inspector .\mcp\Scripts\python.exe rag_server.py                                                                                             
+                                                 
+add documents in doc means after run : python ingest.py

@@ -1,0 +1,7 @@
+IT Security Policy
+Passwords must be at least 12 characters and changed every 90 days.
+Multi-factor authentication is mandatory for email and the VPN.
+Employees must lock their laptop screen when leaving their desk.
+Lost or stolen devices must be reported to the IT helpdesk within 2 hours.
+Company data must not be stored on personal USB drives or personal cloud storage.
+Suspicious emails should be forwarded to security@company.example and not opened.
