@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+mcp/
+
+# Vector store and index manifest (rebuilt automatically)
+db/
+ingested.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Private documents (keep only samples, if any)
+docs/*
+!docs/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
